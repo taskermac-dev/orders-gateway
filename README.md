@@ -1,4 +1,4 @@
-# demo-go-generated-code
+# orders-gateway
 
 A single Go module whose **generated code is scanned as source at 0%**:
 
